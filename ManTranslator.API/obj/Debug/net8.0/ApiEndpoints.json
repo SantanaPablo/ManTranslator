@@ -1,0 +1,34 @@
+[
+  {
+    "ContainingType": "ManTranslator.API.Controllers.TranslatorController",
+    "Method": "Decode",
+    "RelativePath": "api/Translator/decode",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "ManTranslator.Application.DTOs.TranslationRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ManTranslator.API.Controllers.TranslatorController",
+    "Method": "UploadSeed",
+    "RelativePath": "api/Translator/upload-seed",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "file",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

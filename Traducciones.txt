@@ -1,0 +1,922 @@
+[
+  {
+    "FraseOriginal": "Hola perdida",
+    "SignificadoReal": "Me acordé que existís y quiero ver si la puedo poner."
+  },
+  {
+    "FraseOriginal": "Sos re buena persona",
+    "SignificadoReal": "Te estoy preparando el terreno para ver si la puedo poner."
+  },
+  {
+    "FraseOriginal": "Me caes bien",
+    "SignificadoReal": "Sos tolerable, por ahora. Estoy viendo si me da la oportunidad de ponerla."
+  },
+  {
+    "FraseOriginal": "Qué linda sonrisa",
+    "SignificadoReal": "Estoy analizando tus rasgos, a ver si sos apta para que la ponga."
+  },
+  {
+    "FraseOriginal": "Tenés novio?",
+    "SignificadoReal": "Necesito saber si hay competencia para ver si la puedo poner."
+  },
+  {
+    "FraseOriginal": "Me hacés reír",
+    "SignificadoReal": "Sos un buen entretenimiento mientras espero la chance de ponerla."
+  },
+  {
+    "FraseOriginal": "Pensé en vos",
+    "SignificadoReal": "Me aburría, y pensé que quizás se podía dar para ponerla."
+  },
+  {
+    "FraseOriginal": "Sos distinta",
+    "SignificadoReal": "Sos la distinta entre las otras... con las que ya puse. Ahora quiero ponerla con vos."
+  },
+  {
+    "FraseOriginal": "Sos muy inteligente",
+    "SignificadoReal": "Me gusta que captes rápido mis indirectas para que la ponga."
+  },
+  {
+    "FraseOriginal": "Me encanta cómo pensás",
+    "SignificadoReal": "Si pensamos igual, quizás también la podemos poner."
+  },
+  {
+    "FraseOriginal": "Te soñé anoche",
+    "SignificadoReal": "No, no te soñé, pero es la excusa perfecta para ver si la puedo poner."
+  },
+  {
+    "FraseOriginal": "Estás diferente últimamente",
+    "SignificadoReal": "Estás más buena, y estoy pensando seriamente en ponerla."
+  },
+  {
+    "FraseOriginal": "Nunca conocí a alguien como vos",
+    "SignificadoReal": "Hasta ahora no tuve la oportunidad de ponerla con alguien como vos."
+  },
+  {
+    "FraseOriginal": "Qué hacés tan sola por acá?",
+    "SignificadoReal": "Estoy buscando una excusa para acercarme y ver si la puedo poner."
+  },
+  {
+    "FraseOriginal": "Me gustaría invitarte un café",
+    "SignificadoReal": "Necesito una excusa para verte y ver si en algún momento la puedo poner."
+  },
+  {
+    "FraseOriginal": "Sos muy madura para tu edad",
+    "SignificadoReal": "Sos lo suficientemente madura como para entender que quiero ponerla."
+  },
+  {
+    "FraseOriginal": "Te respeto mucho",
+    "SignificadoReal": "Respeto tu autonomía, pero en el fondo quiero ponerla."
+  },
+  {
+    "FraseOriginal": "Sos una gran amiga",
+    "SignificadoReal": "Una amiga a la que le tengo ganas de ponerla."
+  },
+  {
+    "FraseOriginal": "Podés confiar en mí",
+    "SignificadoReal": "Confía en mí, así es más fácil que la ponga."
+  },
+  {
+    "FraseOriginal": "Sos como una hermanita para mí",
+    "SignificadoReal": "Una hermanita con la que fantaseo con ponerla."
+  },
+  {
+    "FraseOriginal": "Me divertís",
+    "SignificadoReal": "Gracias por reírte de mis chistes y por estar ahí, esperando que la ponga."
+  },
+  {
+    "FraseOriginal": "Qué bueno encontrarte!",
+    "SignificadoReal": "Me viene de 10, a ver si se da la oportunidad de ponerla."
+  },
+  {
+    "FraseOriginal": "Estás hermosa hoy",
+    "SignificadoReal": "Me das ganas de ponerla."
+  },
+  {
+    "FraseOriginal": "Sos la única que me entiende",
+    "SignificadoReal": "Porque me das la razón en todo, lo que me da esperanza de ponerla."
+  },
+  {
+    "FraseOriginal": "Me inspirás",
+    "SignificadoReal": "Inspirás mi deseo de ponerla."
+  },
+  {
+    "FraseOriginal": "No te vayas lejos",
+    "SignificadoReal": "Quédate cerca, así en algún momento la puedo poner."
+  },
+  {
+    "FraseOriginal": "Siempre pienso en vos cuando...",
+    "SignificadoReal": "Cuando pienso en ponerla, pienso en vos."
+  },
+  {
+    "FraseOriginal": "Me ayudaste mucho",
+    "SignificadoReal": "Me ayudaste a acercarme lo suficiente para que la ponga."
+  },
+  {
+    "FraseOriginal": "Sos mi cable a tierra",
+    "SignificadoReal": "Sos mi cable a tierra que me baja a la realidad, que quiero ponerla."
+  },
+  {
+    "FraseOriginal": "Me encantaría verte de nuevo",
+    "SignificadoReal": "Para ver si esta vez la puedo poner."
+  },
+  {
+    "FraseOriginal": "Sos la mejor",
+    "SignificadoReal": "La mejor para que la ponga."
+  },
+  {
+    "FraseOriginal": "No cambies nunca",
+    "SignificadoReal": "Para que sigas siendo accesible y la pueda poner."
+  },
+  {
+    "FraseOriginal": "Me hacés sentir cómodo",
+    "SignificadoReal": "Me siento tan cómodo que ya quiero ponerla."
+  },
+  {
+    "FraseOriginal": "Sos un sol",
+    "SignificadoReal": "Iluminás mi día y mi noche... con la posibilidad de ponerla."
+  },
+  {
+    "FraseOriginal": "Te quiero mucho (como amiga)",
+    "SignificadoReal": "Te quiero mucho, pero quiero ponerla."
+  },
+  {
+    "FraseOriginal": "Sos indispensable para mí",
+    "SignificadoReal": "Indispensable para mis planes de ponerla."
+  },
+  {
+    "FraseOriginal": "Qué hacés esta noche?",
+    "SignificadoReal": "Estoy libre, ¿querés que veamos si la puedo poner?"
+  },
+  {
+    "FraseOriginal": "Me encantaría que me acompañes",
+    "SignificadoReal": "Acompañame, y de paso, vemos si la puedo poner."
+  },
+  {
+    "FraseOriginal": "Me gustaría contarte algo",
+    "SignificadoReal": "Necesito generar confianza para ver si la puedo poner."
+  },
+  {
+    "FraseOriginal": "Sos mi cómplice",
+    "SignificadoReal": "Cómplice para que la ponga."
+  },
+  {
+    "FraseOriginal": "Siempre me alegras el día",
+    "SignificadoReal": "Siempre me alegras el día, especialmente si te vas a dejar ponerla."
+  },
+  {
+    "FraseOriginal": "Sos un ángel",
+    "SignificadoReal": "Un ángel con el que quiero ponerla."
+  },
+  {
+    "FraseOriginal": "Estoy pensando en vos",
+    "SignificadoReal": "Y estoy pensando en ponerla."
+  },
+  {
+    "FraseOriginal": "Sos el tipo de mujer que...",
+    "SignificadoReal": "Con la que quiero ponerla."
+  },
+  {
+    "FraseOriginal": "Me sorprendés",
+    "SignificadoReal": "No esperaba que fueras tan fácil de convencer para que la ponga."
+  },
+  {
+    "FraseOriginal": "Sos muy especial",
+    "SignificadoReal": "Tan especial que quiero ponerla con vos."
+  },
+  {
+    "FraseOriginal": "No te olvides de mí",
+    "SignificadoReal": "No me olvides, así te puedo recordar que quiero ponerla."
+  },
+  {
+    "FraseOriginal": "Me gusta pasar tiempo con vos",
+    "SignificadoReal": "Porque cada minuto es una oportunidad para ponerla."
+  },
+  {
+    "FraseOriginal": "Sos increíble",
+    "SignificadoReal": "Increíblemente atractiva, lo que me hace querer ponerla."
+  },
+  {
+    "FraseOriginal": "Qué lindo día para...",
+    "SignificadoReal": "Qué lindo día para que la ponga."
+  },
+  {
+    "FraseOriginal": "Me haces feliz",
+    "SignificadoReal": "Me hacés feliz, especialmente si la pongo."
+  },
+  {
+    "FraseOriginal": "Me gustaría conocerte mejor",
+    "SignificadoReal": "Para saber bien cómo hacer para ponerla."
+  },
+  {
+    "FraseOriginal": "Me gustaría ser como vos",
+    "SignificadoReal": "Me gustaría ser como vos, así podría ponerla con vos."
+  },
+  {
+    "FraseOriginal": "Te aprecio mucho",
+    "SignificadoReal": "Aprecio la posibilidad de ponerla."
+  },
+  {
+    "FraseOriginal": "Sos una luz en mi vida",
+    "SignificadoReal": "Una luz que me guía directo a ponerla."
+  },
+  {
+    "FraseOriginal": "Me dejaste pensando",
+    "SignificadoReal": "Me dejaste pensando en cómo voy a ponerla."
+  },
+  {
+    "FraseOriginal": "Sos lo que necesito",
+    "SignificadoReal": "Lo que necesito es ponerla."
+  },
+  {
+    "FraseOriginal": "Me gustaría que fueras mi...",
+    "SignificadoReal": "Me gustaría que fueras la persona con la que la ponga."
+  },
+  {
+    "FraseOriginal": "Qué te parece si...",
+    "SignificadoReal": "Hacemos lo que sea para que la ponga."
+  },
+  {
+    "FraseOriginal": "Me preocupo por vos",
+    "SignificadoReal": "Me preocupo por vos, para que estés bien y me dejes ponerla."
+  },
+  {
+    "FraseOriginal": "Sos la mujer de mis sueños",
+    "SignificadoReal": "La mujer con la que sueño ponerla."
+  },
+  {
+    "FraseOriginal": "Me haces sentir seguro",
+    "SignificadoReal": "Me siento seguro de que voy a poder ponerla."
+  },
+  {
+    "FraseOriginal": "No sé qué haría sin vos",
+    "SignificadoReal": "No sé con quién más la pondría si no estás."
+  },
+  {
+    "FraseOriginal": "Sos un tesoro",
+    "SignificadoReal": "Un tesoro que quiero desenterrar y ponerla."
+  },
+  {
+    "FraseOriginal": "Me encantaría que vinieras",
+    "SignificadoReal": "Me encantaría que vinieras... para ponerla."
+  },
+  {
+    "FraseOriginal": "Me gusta tu forma de ser",
+    "SignificadoReal": "Me gusta tu forma de ser porque me da esperanza de ponerla."
+  },
+  {
+    "FraseOriginal": "Sos una inspiración",
+    "SignificadoReal": "Inspirás mi deseo de ponerla."
+  },
+  {
+    "FraseOriginal": "Siempre me sacas una sonrisa",
+    "SignificadoReal": "Y cada sonrisa me acerca a ponerla."
+  },
+  {
+    "FraseOriginal": "Me siento bien cuando estoy con vos",
+    "SignificadoReal": "Me siento bien, con la expectativa de ponerla."
+  },
+  {
+    "FraseOriginal": "Sos una obra de arte",
+    "SignificadoReal": "Una obra de arte que quiero admirar de cerca... y ponerla."
+  },
+  {
+    "FraseOriginal": "Me encantaría que fuéramos más que amigos",
+    "SignificadoReal": "Quiero que seamos más que amigos, para poder ponerla."
+  },
+  {
+    "FraseOriginal": "Sos la mujer perfecta",
+    "SignificadoReal": "Perfecta para ponerla."
+  },
+  {
+    "FraseOriginal": "Me gustas mucho",
+    "SignificadoReal": "Me gustas mucho, para ponerla."
+  },
+  {
+    "FraseOriginal": "Sos mi persona favorita",
+    "SignificadoReal": "Mi persona favorita para ponerla."
+  },
+  {
+    "FraseOriginal": "Estoy aquí para vos",
+    "SignificadoReal": "Estoy aquí para vos, y para ponerla."
+  },
+  {
+    "FraseOriginal": "Me gusta pasar el rato con vos",
+    "SignificadoReal": "Me gusta pasar el rato con vos, si al final la pongo."
+  },
+  {
+    "FraseOriginal": "Sos un ser de luz",
+    "SignificadoReal": "Un ser de luz que me ilumina el camino a ponerla."
+  },
+  {
+    "FraseOriginal": "Me gustaría invitarte a salir",
+    "SignificadoReal": "Para ver si en la salida se da la oportunidad de ponerla."
+  },
+  {
+    "FraseOriginal": "Sos diferente a las demás",
+    "SignificadoReal": "Diferente porque con vos quiero ponerla."
+  },
+  {
+    "FraseOriginal": "Qué linda sorpresa!",
+    "SignificadoReal": "Linda sorpresa para ver si la pongo."
+  },
+  {
+    "FraseOriginal": "Me gustaría ayudarte",
+    "SignificadoReal": "Me gustaría ayudarte... para que después la ponga."
+  },
+  {
+    "FraseOriginal": "Sos muy graciosa",
+    "SignificadoReal": "Sos graciosa, y eso hace más fácil que la ponga."
+  },
+  {
+    "FraseOriginal": "Qué bien te ves!",
+    "SignificadoReal": "Te ves tan bien que me dan ganas de ponerla."
+  },
+  {
+    "FraseOriginal": "Me gusta tu estilo",
+    "SignificadoReal": "Me gusta tu estilo, y lo que imagino que hay debajo para ponerla."
+  },
+  {
+    "FraseOriginal": "Sos un encanto",
+    "SignificadoReal": "Un encanto que espero que se deje ponerla."
+  },
+  {
+    "FraseOriginal": "Me tenés pensando",
+    "SignificadoReal": "Me tenés pensando en cómo voy a hacer para ponerla."
+  },
+  {
+    "FraseOriginal": "Sos única",
+    "SignificadoReal": "Única con la que quiero ponerla."
+  },
+  {
+    "FraseOriginal": "Me haces falta",
+    "SignificadoReal": "Me haces falta, porque quiero ponerla."
+  },
+  {
+    "FraseOriginal": "Sos mi confidente",
+    "SignificadoReal": "Mi confidente, y mi objetivo para ponerla."
+  },
+  {
+    "FraseOriginal": "Me gusta tu compañía",
+    "SignificadoReal": "Me gusta tu compañía, y me gustaría la tuya en la cama para ponerla."
+  },
+  {
+    "FraseOriginal": "Sos una persona increíble",
+    "SignificadoReal": "Increíblemente cerca de que la ponga."
+  },
+  {
+    "FraseOriginal": "Me gustaría que fuéramos inseparables",
+    "SignificadoReal": "Inseparables, así siempre puedo ponerla."
+  },
+  {
+    "FraseOriginal": "Sos mi alma gemela",
+    "SignificadoReal": "Mi alma gemela para ponerla."
+  },
+  {
+    "FraseOriginal": "Me entiendes como nadie",
+    "SignificadoReal": "Me entiendes tan bien que seguro me dejás ponerla."
+  },
+  {
+    "FraseOriginal": "Eres el pilar de mi vida",
+    "SignificadoReal": "El pilar que sostiene mi esperanza de ponerla."
+  },
+  {
+    "FraseOriginal": "Me gustas así como sos",
+    "SignificadoReal": "Me gustas así como sos, y así quiero ponerla."
+  },
+  {
+    "FraseOriginal": "Sos una bendición",
+    "SignificadoReal": "Una bendición si la puedo poner."
+  },
+  {
+    "FraseOriginal": "Me gustaría pasar más tiempo con vos",
+    "SignificadoReal": "Para maximizar las chances de ponerla."
+  },
+  {
+    "FraseOriginal": "Sos mi refugio",
+    "SignificadoReal": "Mi refugio para descansar después de ponerla."
+  },
+  {
+    "FraseOriginal": "Me haces sentir vivo",
+    "SignificadoReal": "Me haces sentir vivo, y con muchas ganas de ponerla."
+  },
+  {
+    "FraseOriginal": "Sos el amor de mi vida",
+    "SignificadoReal": "El amor de mi vida... para ponerla."
+  },
+  {
+    "FraseOriginal": "Me gustaría que me des una oportunidad",
+    "SignificadoReal": "Una oportunidad para ponerla."
+  },
+  {
+    "FraseOriginal": "Sos la persona más importante para mí",
+    "SignificadoReal": "La persona más importante para que la ponga."
+  },
+  {
+    "FraseOriginal": "Me gustaría que sepas que...",
+    "SignificadoReal": "Que quiero ponerla."
+  },
+  {
+    "FraseOriginal": "Sos mi todo",
+    "SignificadoReal": "Mi todo, si me dejás ponerla."
+  },
+  {
+    "FraseOriginal": "Me gustaría que me des un consejo",
+    "SignificadoReal": "Un consejo sobre cómo ponerla."
+  },
+  {
+    "FraseOriginal": "Sos la solución a mis problemas",
+    "SignificadoReal": "La solución para ponerla."
+  },
+  {
+    "FraseOriginal": "Cómo estás?",
+    "SignificadoReal": "Sos terrible yegua y quiero ver si me das bola."
+  },
+  {
+    "FraseOriginal": "No eran tan amigo mío",
+    "SignificadoReal": "Sos terrible buitre y voy a traicionar a mi amigo, porque la quiero poner."
+  },
+  {
+    "FraseOriginal": "No te merecía",
+    "SignificadoReal": "Siempre te tuve ganas, y me arrepiento de no haberlo intentado para ponerla."
+  },
+  {
+    "FraseOriginal": "Qué casualidad verte por acá",
+    "SignificadoReal": "Te estuve siguiendo para ver si se da la oportunidad de ponerla."
+  },
+  {
+    "FraseOriginal": "Me contaron de vos",
+    "SignificadoReal": "Estuve investigando cómo hacer para ponerla con vos."
+  },
+  {
+    "FraseOriginal": "Sos la única que me saca de mis problemas",
+    "SignificadoReal": "Sos la única a la que le puedo pedir favores para ver si después la pongo."
+  },
+  {
+    "FraseOriginal": "Te vi y no pude evitar saludarte",
+    "SignificadoReal": "Te vi y no pude evitar acercarme para ver si se da la de ponerla."
+  },
+  {
+    "FraseOriginal": "Necesito un favor tuyo",
+    "SignificadoReal": "Necesito que me ayudes, así después te pido que la ponga."
+  },
+  {
+    "FraseOriginal": "Che, ¿estás ocupada?",
+    "SignificadoReal": "Estoy libre, ¿querés que la ponga?"
+  },
+  {
+    "FraseOriginal": "Te estaba por escribir",
+    "SignificadoReal": "Te iba a escribir para ver si la pongo, pero te adelantaste."
+  },
+  {
+    "FraseOriginal": "Qué onda?",
+    "SignificadoReal": "Qué onda, ¿se puede poner?"
+  },
+  {
+    "FraseOriginal": "Me gustás un montón",
+    "SignificadoReal": "Me gustás un montón y quiero ponerla."
+  },
+  {
+    "FraseOriginal": "No puedo dejar de pensar en vos",
+    "SignificadoReal": "No puedo dejar de pensar en ponerla con vos."
+  },
+  {
+    "FraseOriginal": "Me tenés loco",
+    "SignificadoReal": "Me tenés loco por ponerla."
+  },
+  {
+    "FraseOriginal": "Te quiero para mí",
+    "SignificadoReal": "Te quiero para mí, para ponerla cuando quiera."
+  },
+  {
+    "FraseOriginal": "Me fascinás",
+    "SignificadoReal": "Me fascinás, y quiero ponerla con vos."
+  },
+  {
+    "FraseOriginal": "Siempre pienso en nosotros",
+    "SignificadoReal": "Siempre pienso en nosotros poniendo."
+  },
+  {
+    "FraseOriginal": "Me gustaría conocer a tu familia",
+    "SignificadoReal": "Me gustaría conocer a tu familia para ganarme su confianza y ponerla con vos."
+  },
+  {
+    "FraseOriginal": "Sos un bombón",
+    "SignificadoReal": "Sos un bombón, y quiero ponerla."
+  },
+  {
+    "FraseOriginal": "Qué bien la pasamos el otro día",
+    "SignificadoReal": "Qué bien la pasamos, casi la pongo."
+  },
+  {
+    "FraseOriginal": "Deberíamos repetir",
+    "SignificadoReal": "Deberíamos repetir, y esta vez la pongo."
+  },
+  {
+    "FraseOriginal": "Sos mi debilidad",
+    "SignificadoReal": "Sos mi debilidad, y por eso quiero ponerla."
+  },
+  {
+    "FraseOriginal": "Me gustaría que me acompañes a un evento",
+    "SignificadoReal": "Me gustaría que me acompañes a un evento, así después la pongo."
+  },
+  {
+    "FraseOriginal": "Me encantas",
+    "SignificadoReal": "Me encantas, me volvés loco por ponerla."
+  },
+  {
+    "FraseOriginal": "Tenés algo que me vuelve loco",
+    "SignificadoReal": "Tenés algo que me vuelve loco y quiero ponerla."
+  },
+  {
+    "FraseOriginal": "Me gustaría que fueras mi novia",
+    "SignificadoReal": "Me gustaría que fueras mi novia, para ponerla sin problemas."
+  },
+  {
+    "FraseOriginal": "Sos la indicada",
+    "SignificadoReal": "La indicada para que la ponga."
+  },
+  {
+    "FraseOriginal": "Me complementas",
+    "SignificadoReal": "Me complementas, y así me ayudas a ponerla."
+  },
+  {
+    "FraseOriginal": "Me gustaría que te quedes en casa",
+    "SignificadoReal": "Me gustaría que te quedes en casa, así la pongo."
+  },
+  {
+    "FraseOriginal": "Tengo algo para contarte, pero en persona",
+    "SignificadoReal": "Tengo algo para contarte, pero es una excusa para verte y ponerla."
+  },
+  {
+    "FraseOriginal": "Me gusta tu risa",
+    "SignificadoReal": "Me gusta tu risa, y quiero ponerla."
+  },
+  {
+    "FraseOriginal": "Sos pura energía",
+    "SignificadoReal": "Sos pura energía para ponerla sin parar."
+  },
+  {
+    "FraseOriginal": "Me encantaría que me mimes",
+    "SignificadoReal": "Me encantaría que me mimes... y que me dejes ponerla."
+  },
+  {
+    "FraseOriginal": "Sos la luz de mis ojos",
+    "SignificadoReal": "La luz que me guía para ponerla."
+  },
+  {
+    "FraseOriginal": "Me encantaría que me visites",
+    "SignificadoReal": "Me encantaría que me visites... y que la ponga."
+  },
+  {
+    "FraseOriginal": "Me gustaría que conozcas mi mundo",
+    "SignificadoReal": "Quiero que conozcas mi mundo, para que sea más fácil ponerla."
+  },
+  {
+    "FraseOriginal": "Sos el mejor regalo",
+    "SignificadoReal": "El mejor regalo es la oportunidad de ponerla."
+  },
+  {
+    "FraseOriginal": "Me gusta tu forma de vestir",
+    "SignificadoReal": "Me gusta tu forma de vestir porque me imagino cómo te quedaría menos ropa... al ponerla."
+  },
+  {
+    "FraseOriginal": "Cuando vamos a tomar algo?",
+    "SignificadoReal": "Te quiero hacer tomar del pico."
+  },
+  {
+    "FraseOriginal": "Vayamos a tomar una birra",
+    "SignificadoReal": "Quiero que tomes otra cosa, hdm."
+  },
+  {
+    "FraseOriginal": "Tenés lindos ojos",
+    "SignificadoReal": "Tenés altas tetas pero me hago el que no miro."
+  },
+  {
+    "FraseOriginal": "Tenés una voz muy dulce",
+    "SignificadoReal": "Me dan ganas de escucharla mientras la pongo."
+  },
+  {
+    "FraseOriginal": "Me encanta tu forma de pensar",
+    "SignificadoReal": "Si pensás como yo, quizás también quieras ponerla."
+  },
+  {
+    "FraseOriginal": "Estás más linda que nunca",
+    "SignificadoReal": "Estás tan buena que ya no me puedo contener."
+  },
+  {
+    "FraseOriginal": "No me caía bien tu ex",
+    "SignificadoReal": "Te tengo ganas y soy terrible buitre."
+  },
+  {
+    "FraseOriginal": "Qué bueno que cortaste",
+    "SignificadoReal": "Ahora tengo vía libre para intentar ponerla."
+  },
+  {
+    "FraseOriginal": "Qué coincidencia encontrarte acá",
+    "SignificadoReal": "Te estuve stalkeando todo el día."
+  },
+  {
+    "FraseOriginal": "Qué linda que estás hoy",
+    "SignificadoReal": "Hoy más que nunca quiero ponerla."
+  },
+  {
+    "FraseOriginal": "Tenés una energía re linda",
+    "SignificadoReal": "Me re calentás pero me hago el espiritual."
+  },
+  {
+    "FraseOriginal": "Tenés una energía hermosa",
+    "SignificadoReal": "Siento una vibración... entre las piernas."
+  },
+  {
+    "FraseOriginal": "Nos entendemos re bien",
+    "SignificadoReal": "Por eso creo que podríamos entendernos mejor en la cama."
+  },
+  {
+    "FraseOriginal": "Siempre tenés buenos temas de conversación",
+    "SignificadoReal": "Y yo tengo un tema pendiente: ponerla."
+  },
+  {
+    "FraseOriginal": "Me hacés pensar mucho",
+    "SignificadoReal": "Sobre todo en cómo ponértela"
+  },
+  {
+    "FraseOriginal": "No soy celoso",
+    "SignificadoReal": "Soy alto, pata de lana, y te quiero entrar."
+  },
+  {
+    "FraseOriginal": "¿Estás saliendo con alguien?",
+    "SignificadoReal": "Así calculo si vale la pena arriesgarme para ponértela."
+  },
+  {
+    "FraseOriginal": "Me acuerdo de vos",
+    "SignificadoReal": "Me acuerdo de vos... y de las ganas que tengo de ponerla."
+  },
+  {
+    "FraseOriginal": "Qué tal si nos ponemos al día?",
+    "SignificadoReal": "Qué tal si nos ponemos al día... y te pongo al día con mis ganas."
+  },
+  {
+    "FraseOriginal": "Sos un sol de persona",
+    "SignificadoReal": "Sos un sol, y quiero que me ilumines la noche para ponerla."
+  },
+  {
+    "FraseOriginal": "Me gusta tu vibra",
+    "SignificadoReal": "Me gusta tu vibra, esa que me da la señal para que la ponga."
+  },
+  {
+    "FraseOriginal": "Siempre tenés algo interesante para decir",
+    "SignificadoReal": "Siempre tenés algo interesante, pero más interesante sería si me dejas ponerla."
+  },
+  {
+    "FraseOriginal": "Podríamos hacer algo el finde",
+    "SignificadoReal": "Podríamos hacer algo el finde, y ese algo es que la pongo."
+  },
+  {
+    "FraseOriginal": "Sos una gran consejera",
+    "SignificadoReal": "Sos una gran consejera, y yo necesito un consejo para que me dejes ponerla."
+  },
+  {
+    "FraseOriginal": "Me alegraste el día",
+    "SignificadoReal": "Me alegraste el día, pero más me alegraría si la pongo."
+  },
+  {
+    "FraseOriginal": "Qué linda te queda esa ropa",
+    "SignificadoReal": "Qué linda te queda esa ropa... y qué ganas de quitártela para ponerla."
+  },
+  {
+    "FraseOriginal": "Me gustaría invitarte a mi cumpleaños",
+    "SignificadoReal": "Me gustaría invitarte a mi cumpleaños para que me des un regalo... y no hablo de torta."
+  },
+  {
+    "FraseOriginal": "Sos muy atenta",
+    "SignificadoReal": "Sos muy atenta, ojalá también lo seas para que la ponga."
+  },
+  {
+    "FraseOriginal": "Qué bien que congeniamos",
+    "SignificadoReal": "Qué bien que congeniamos... en la cama sería mejor."
+  },
+  {
+    "FraseOriginal": "Me encantaría verte sonreír siempre",
+    "SignificadoReal": "Me encantaría verte sonreír siempre, sobre todo después de que la ponga."
+  },
+  {
+    "FraseOriginal": "Avísame cuando llegues a casa",
+    "SignificadoReal": "Avísame cuando llegues a casa para ver si no tenés a nadie más y se me da la de ponerla."
+  },
+  {
+    "FraseOriginal": "Me preocupa que andes sola",
+    "SignificadoReal": "Me preocupa que andes sola y que otro te ponga antes que yo."
+  },
+  {
+    "FraseOriginal": "Estoy un poco aburrido/solo",
+    "SignificadoReal": "Estoy aburrido/solo y tengo ganas de ponerla."
+  },
+  {
+    "FraseOriginal": "Me encanta tu inteligencia",
+    "SignificadoReal": "Me encanta tu inteligencia porque me hacés sentir menos boludo cuando la pongo."
+  },
+  {
+    "FraseOriginal": "Sos muy buena escuchando",
+    "SignificadoReal": "Sos muy buena escuchando, ahora escuchá mis ganas de ponerla."
+  },
+  {
+    "FraseOriginal": "Pensé en vos para este plan",
+    "SignificadoReal": "Pensé en vos para este plan, que incluye ponerla."
+  },
+  {
+    "FraseOriginal": "Necesito desahogarme",
+    "SignificadoReal": "Necesito desahogarme con vos, y después desahogarme poniéndola."
+  },
+  {
+    "FraseOriginal": "Me gusta tu actitud",
+    "SignificadoReal": "Me gusta tu actitud, esa que me hace pensar que se puede poner."
+  },
+  {
+    "FraseOriginal": "¿Qué te gustaría hacer?",
+    "SignificadoReal": "¿Qué te gustaría hacer para que después te la ponga?"
+  },
+  {
+    "FraseOriginal": "Me hacés sentir que soy importante",
+    "SignificadoReal": "Me hacés sentir importante... y que te la puedo poner."
+  },
+  {
+    "FraseOriginal": "Sos única para mí",
+    "SignificadoReal": "Sos única para mí, especialmente para ponerla."
+  },
+  {
+    "FraseOriginal": "Me dejás sin palabras",
+    "SignificadoReal": "Me dejás sin palabras, y con ganas de ponerla."
+  },
+  {
+    "FraseOriginal": "Qué lindo que compartamos esto",
+    "SignificadoReal": "Qué lindo que compartamos esto... y que después compartamos la cama."
+  },
+  {
+    "FraseOriginal": "Me divierte mucho estar con vos",
+    "SignificadoReal": "Me divierte mucho estar con vos, pero más me divertiría ponerla."
+  },
+  {
+    "FraseOriginal": "Siempre aprendo algo nuevo de vos",
+    "SignificadoReal": "Siempre aprendo algo nuevo de vos, como nuevas formas de querer ponerla."
+  },
+  {
+    "FraseOriginal": "Me encantaría que me acompañes en esto",
+    "SignificadoReal": "Me encantaría que me acompañes en esto, y después en la cama."
+  },
+  {
+    "FraseOriginal": "Sos una mujer fuerte",
+    "SignificadoReal": "Sos una mujer fuerte, y quiero ponerla con vos."
+  },
+  {
+    "FraseOriginal": "Me gusta tu forma de ver la vida",
+    "SignificadoReal": "Me gusta tu forma de ver la vida, que espero que sea optimista para ponerla."
+  },
+  {
+    "FraseOriginal": "Qué bueno que nos encontramos",
+    "SignificadoReal": "Qué bueno que nos encontramos, y que se dé la oportunidad de ponerla."
+  },
+  {
+    "FraseOriginal": "Sos el mejor apoyo",
+    "SignificadoReal": "Sos el mejor apoyo, para que la ponga."
+  },
+  {
+    "FraseOriginal": "Me encantaría que nos diéramos una oportunidad",
+    "SignificadoReal": "Me encantaría que nos diéramos una oportunidad... de ponerla."
+  },
+  {
+    "FraseOriginal": "Sos el sueño de cualquier hombre",
+    "SignificadoReal": "El sueño de cualquier hombre... para ponerla."
+  },
+  {
+    "FraseOriginal": "Me hacés sentir que todo es posible",
+    "SignificadoReal": "Me hacés sentir que todo es posible, incluso ponerla."
+  },
+  {
+    "FraseOriginal": "Me gustaría que me cuentes tus secretos",
+    "SignificadoReal": "Me gustaría que me cuentes tus secretos para generar confianza y que la ponga."
+  },
+  {
+    "FraseOriginal": "Sos mi razón de ser",
+    "SignificadoReal": "Sos mi razón de ser... para ponerla."
+  },
+  {
+    "FraseOriginal": "Me gustaría que me dejes entrar en tu mundo",
+    "SignificadoReal": "Me gustaría que me dejes entrar en tu mundo, y en tu cama."
+  },
+  {
+    "FraseOriginal": "La mejor compañía para ponerla.",
+    "SignificadoReal": "Siempre me sacás una sonrisa"
+  },
+  {
+    "FraseOriginal": "Siempre me sacás una sonrisa, y con cada una, se me prende más la mecha.",
+    "SignificadoReal": "Me hacés sentir que no estoy solo"
+  },
+  {
+    "FraseOriginal": "Me hacés sentir que no estoy solo, y que hay una chance de ponerla.",
+    "SignificadoReal": "Sos una bendición en mi vida"
+  },
+  {
+    "FraseOriginal": "Me gustaría pasar más tiempo a solas con vos",
+    "SignificadoReal": "Me gustaría pasar más tiempo a solas con vos, para ver si la pongo."
+  },
+  {
+    "FraseOriginal": "Sos el refugio de mis pensamientos",
+    "SignificadoReal": "Mi refugio para mis pensamientos de ponerla."
+  },
+  {
+    "FraseOriginal": "Me hacés sentir más vivo",
+    "SignificadoReal": "Me hacés sentir más vivo y con ganas de ponerla."
+  },
+  {
+    "FraseOriginal": "Tenés una mirada que mata",
+    "SignificadoReal": "Tenés una mirada que mata, y ya ando con ganas de arrimar el bochín."
+  },
+  {
+    "FraseOriginal": "Me volvés loco",
+    "SignificadoReal": "Me volvés loco y te re quiero arrimar la trucha."
+  },
+  {
+    "FraseOriginal": "Qué bien que te queda eso",
+    "SignificadoReal": "Qué bien que te queda eso, me dan ganas de encarar y arrimar los papeles."
+  },
+  {
+    "FraseOriginal": "Sos una mina increíble",
+    "SignificadoReal": "Sos una mina increíble, y la verdad que me encantaría arrimar el bochín."
+  },
+  {
+    "FraseOriginal": "Me estás partiendo la cabeza",
+    "SignificadoReal": "Me estás partiendo la cabeza, y me encantaría pegarte un saque."
+  },
+  {
+    "FraseOriginal": "Qué ganas de verte",
+    "SignificadoReal": "Qué ganas de verte y apretarte contra la pared."
+  },
+  {
+    "FraseOriginal": "Tenés toda la onda",
+    "SignificadoReal": "Tenés toda la onda, y yo quiero ver si hay chance de arrimar el bochín."
+  },
+  {
+    "FraseOriginal": "Sos terrible bombón",
+    "SignificadoReal": "Sos terrible bombón, y quiero probar ese postrecito."
+  },
+  {
+    "FraseOriginal": "Qué pinta que tenés hoy",
+    "SignificadoReal": "Qué pinta que tenés hoy, ya me dan ganas de apretar cachetes."
+  },
+  {
+    "FraseOriginal": "Me tenés recaliente",
+    "SignificadoReal": "Me tenés recaliente, y si pinta, te arrimo el bochín a full."
+  },
+  {
+    "FraseOriginal": "Sos para chuparse los dedos",
+    "SignificadoReal": "Sos para chuparse los dedos, y yo te quiero arrimar la estocada."
+  },
+  {
+    "FraseOriginal": "Qué ganas de hacerte de todo",
+    "SignificadoReal": "Qué ganas de hacerte de todo, ya me sale humo por los oídos."
+  },
+  {
+    "FraseOriginal": "Me tenés como loco",
+    "SignificadoReal": "Me tenés como loco, esperando a ver cuándo arrimo el bochín."
+  },
+  {
+    "FraseOriginal": "Sos una diosa",
+    "SignificadoReal": "Sos una diosa, y me muero por clavarte una mirada… y algo más."
+  },
+  {
+    "FraseOriginal": "Te parto en ocho",
+    "SignificadoReal": "Te parto en ocho y te armo de nuevo, qué ganas de arrimar el bochín."
+  },
+  {
+    "FraseOriginal": "Sos una bomba",
+    "SignificadoReal": "Sos una bomba, y yo quiero desactivarte a puro besito."
+  },
+  {
+    "FraseOriginal": "Se te nota que sabés lo que hacés",
+    "SignificadoReal": "Se te nota que sabés lo que hacés, y yo ya tengo ganas de arrimar la chata."
+  },
+  {
+    "FraseOriginal": "Sos terrible",
+    "SignificadoReal": "Sos terrible, y me dan ganas de encajarle un chape largo."
+  },
+  {
+    "FraseOriginal": "Me hacés babear",
+    "SignificadoReal": "Me hacés babear, y yo quiero arrimar el bochín para que se me pase."
+  },
+  {
+    "FraseOriginal": "Qué quilombo que me armás",
+    "SignificadoReal": "Qué quilombo que me armás… y yo te quiero arrimar el gancho."
+  },
+  {
+    "FraseOriginal": "Qué ganas que me das",
+    "SignificadoReal": "Qué ganas que me das, me volvés re tonto."
+  },
+  {
+    "FraseOriginal": "Sos la más linda que vi",
+    "SignificadoReal": "Sos la más linda que vi, y no sabés las ganas que tengo de arrimar la ñata."
+  },
+  {
+    "FraseOriginal": "No sabés lo que te haría",
+    "SignificadoReal": "No sabés lo que te haría… y ya me pica por arrimar el bochín."
+  }
+]

@@ -1,0 +1,15 @@
+D:\Users\Pablo Santana\source\repos\ManTranslator\ManTranslator.Application\bin\Debug\net8.0\ManTranslator.Application.deps.json
+D:\Users\Pablo Santana\source\repos\ManTranslator\ManTranslator.Application\bin\Debug\net8.0\ManTranslator.Application.dll
+D:\Users\Pablo Santana\source\repos\ManTranslator\ManTranslator.Application\bin\Debug\net8.0\ManTranslator.Application.pdb
+D:\Users\Pablo Santana\source\repos\ManTranslator\ManTranslator.Application\bin\Debug\net8.0\ManTranslator.Domain.dll
+D:\Users\Pablo Santana\source\repos\ManTranslator\ManTranslator.Application\bin\Debug\net8.0\ManTranslator.Domain.pdb
+D:\Users\Pablo Santana\source\repos\ManTranslator\ManTranslator.Application\obj\Debug\net8.0\ManTranslator.Application.csproj.AssemblyReference.cache
+D:\Users\Pablo Santana\source\repos\ManTranslator\ManTranslator.Application\obj\Debug\net8.0\ManTranslator.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\Pablo Santana\source\repos\ManTranslator\ManTranslator.Application\obj\Debug\net8.0\ManTranslator.Application.AssemblyInfoInputs.cache
+D:\Users\Pablo Santana\source\repos\ManTranslator\ManTranslator.Application\obj\Debug\net8.0\ManTranslator.Application.AssemblyInfo.cs
+D:\Users\Pablo Santana\source\repos\ManTranslator\ManTranslator.Application\obj\Debug\net8.0\ManTranslator.Application.csproj.CoreCompileInputs.cache
+D:\Users\Pablo Santana\source\repos\ManTranslator\ManTranslator.Application\obj\Debug\net8.0\ManTrans.28D2486D.Up2Date
+D:\Users\Pablo Santana\source\repos\ManTranslator\ManTranslator.Application\obj\Debug\net8.0\ManTranslator.Application.dll
+D:\Users\Pablo Santana\source\repos\ManTranslator\ManTranslator.Application\obj\Debug\net8.0\refint\ManTranslator.Application.dll
+D:\Users\Pablo Santana\source\repos\ManTranslator\ManTranslator.Application\obj\Debug\net8.0\ManTranslator.Application.pdb
+D:\Users\Pablo Santana\source\repos\ManTranslator\ManTranslator.Application\obj\Debug\net8.0\ref\ManTranslator.Application.dll

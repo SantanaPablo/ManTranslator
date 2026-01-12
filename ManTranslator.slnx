@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Elementos de la solución/">
+    <File Path="docker-compose.yml" />
+  </Folder>
+  <Project Path="ManTranslator.API/ManTranslator.API.csproj" />
+  <Project Path="ManTranslator.Application/ManTranslator.Application.csproj" />
+  <Project Path="ManTranslator.Domain/ManTranslator.Domain.csproj" />
+  <Project Path="ManTranslator.Infrastructure/ManTranslator.Infrastructure.csproj" />
+</Solution>

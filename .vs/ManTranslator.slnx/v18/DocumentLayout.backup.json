@@ -1,0 +1,382 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F9BB519A-8A51-4D67-9693-69E6D3187468}|ManTranslator.Application\\ManTranslator.Application.csproj|d:\\users\\pablo santana\\source\\repos\\mantranslator\\mantranslator.application\\dtos\\translationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9BB519A-8A51-4D67-9693-69E6D3187468}|ManTranslator.Application\\ManTranslator.Application.csproj|solutionrelative:mantranslator.application\\dtos\\translationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9BB519A-8A51-4D67-9693-69E6D3187468}|ManTranslator.Application\\ManTranslator.Application.csproj|d:\\users\\pablo santana\\source\\repos\\mantranslator\\mantranslator.application\\interfaces\\ai\\iaiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9BB519A-8A51-4D67-9693-69E6D3187468}|ManTranslator.Application\\ManTranslator.Application.csproj|solutionrelative:mantranslator.application\\interfaces\\ai\\iaiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3190E40-600B-4F05-A317-7759A8116D2F}|ManTranslator.API\\ManTranslator.API.csproj|d:\\users\\pablo santana\\source\\repos\\mantranslator\\mantranslator.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3190E40-600B-4F05-A317-7759A8116D2F}|ManTranslator.API\\ManTranslator.API.csproj|solutionrelative:mantranslator.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9BB519A-8A51-4D67-9693-69E6D3187468}|ManTranslator.Application\\ManTranslator.Application.csproj|d:\\users\\pablo santana\\source\\repos\\mantranslator\\mantranslator.application\\interfaces\\ai\\iembeddingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9BB519A-8A51-4D67-9693-69E6D3187468}|ManTranslator.Application\\ManTranslator.Application.csproj|solutionrelative:mantranslator.application\\interfaces\\ai\\iembeddingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3190E40-600B-4F05-A317-7759A8116D2F}|ManTranslator.API\\ManTranslator.API.csproj|d:\\users\\pablo santana\\source\\repos\\mantranslator\\mantranslator.api\\controllers\\translatorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3190E40-600B-4F05-A317-7759A8116D2F}|ManTranslator.API\\ManTranslator.API.csproj|solutionrelative:mantranslator.api\\controllers\\translatorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98812055-920C-456E-BA8F-C7D422F7D875}|ManTranslator.Infrastructure\\ManTranslator.Infrastructure.csproj|d:\\users\\pablo santana\\source\\repos\\mantranslator\\mantranslator.infrastructure\\services\\ai\\ollamaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98812055-920C-456E-BA8F-C7D422F7D875}|ManTranslator.Infrastructure\\ManTranslator.Infrastructure.csproj|solutionrelative:mantranslator.infrastructure\\services\\ai\\ollamaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9BB519A-8A51-4D67-9693-69E6D3187468}|ManTranslator.Application\\ManTranslator.Application.csproj|d:\\users\\pablo santana\\source\\repos\\mantranslator\\mantranslator.application\\interfaces\\vectorstore\\iqdrantservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9BB519A-8A51-4D67-9693-69E6D3187468}|ManTranslator.Application\\ManTranslator.Application.csproj|solutionrelative:mantranslator.application\\interfaces\\vectorstore\\iqdrantservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9BB519A-8A51-4D67-9693-69E6D3187468}|ManTranslator.Application\\ManTranslator.Application.csproj|d:\\users\\pablo santana\\source\\repos\\mantranslator\\mantranslator.application\\usecases\\translatephraseusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9BB519A-8A51-4D67-9693-69E6D3187468}|ManTranslator.Application\\ManTranslator.Application.csproj|solutionrelative:mantranslator.application\\usecases\\translatephraseusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{470831D1-F9A3-4026-A990-FA46E915BD09}|ManTranslator.Domain\\ManTranslator.Domain.csproj|d:\\users\\pablo santana\\source\\repos\\mantranslator\\mantranslator.domain\\traduccionman.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{470831D1-F9A3-4026-A990-FA46E915BD09}|ManTranslator.Domain\\ManTranslator.Domain.csproj|solutionrelative:mantranslator.domain\\traduccionman.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98812055-920C-456E-BA8F-C7D422F7D875}|ManTranslator.Infrastructure\\ManTranslator.Infrastructure.csproj|d:\\users\\pablo santana\\source\\repos\\mantranslator\\mantranslator.infrastructure\\configuration\\qdrantoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98812055-920C-456E-BA8F-C7D422F7D875}|ManTranslator.Infrastructure\\ManTranslator.Infrastructure.csproj|solutionrelative:mantranslator.infrastructure\\configuration\\qdrantoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98812055-920C-456E-BA8F-C7D422F7D875}|ManTranslator.Infrastructure\\ManTranslator.Infrastructure.csproj|d:\\users\\pablo santana\\source\\repos\\mantranslator\\mantranslator.infrastructure\\services\\ai\\ollamaembeddingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98812055-920C-456E-BA8F-C7D422F7D875}|ManTranslator.Infrastructure\\ManTranslator.Infrastructure.csproj|solutionrelative:mantranslator.infrastructure\\services\\ai\\ollamaembeddingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98812055-920C-456E-BA8F-C7D422F7D875}|ManTranslator.Infrastructure\\ManTranslator.Infrastructure.csproj|d:\\users\\pablo santana\\source\\repos\\mantranslator\\mantranslator.infrastructure\\mantranslator.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{98812055-920C-456E-BA8F-C7D422F7D875}|ManTranslator.Infrastructure\\ManTranslator.Infrastructure.csproj|solutionrelative:mantranslator.infrastructure\\mantranslator.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{470831D1-F9A3-4026-A990-FA46E915BD09}|ManTranslator.Domain\\ManTranslator.Domain.csproj|d:\\users\\pablo santana\\source\\repos\\mantranslator\\mantranslator.domain\\mantranslator.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{470831D1-F9A3-4026-A990-FA46E915BD09}|ManTranslator.Domain\\ManTranslator.Domain.csproj|solutionrelative:mantranslator.domain\\mantranslator.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3190E40-600B-4F05-A317-7759A8116D2F}|ManTranslator.API\\ManTranslator.API.csproj|d:\\users\\pablo santana\\source\\repos\\mantranslator\\mantranslator.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F3190E40-600B-4F05-A317-7759A8116D2F}|ManTranslator.API\\ManTranslator.API.csproj|solutionrelative:mantranslator.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98812055-920C-456E-BA8F-C7D422F7D875}|ManTranslator.Infrastructure\\ManTranslator.Infrastructure.csproj|d:\\users\\pablo santana\\source\\repos\\mantranslator\\mantranslator.infrastructure\\services\\processing\\translationprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98812055-920C-456E-BA8F-C7D422F7D875}|ManTranslator.Infrastructure\\ManTranslator.Infrastructure.csproj|solutionrelative:mantranslator.infrastructure\\services\\processing\\translationprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98812055-920C-456E-BA8F-C7D422F7D875}|ManTranslator.Infrastructure\\ManTranslator.Infrastructure.csproj|d:\\users\\pablo santana\\source\\repos\\mantranslator\\mantranslator.infrastructure\\vectorstore\\qdrantinitializerhostedservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98812055-920C-456E-BA8F-C7D422F7D875}|ManTranslator.Infrastructure\\ManTranslator.Infrastructure.csproj|solutionrelative:mantranslator.infrastructure\\vectorstore\\qdrantinitializerhostedservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98812055-920C-456E-BA8F-C7D422F7D875}|ManTranslator.Infrastructure\\ManTranslator.Infrastructure.csproj|d:\\users\\pablo santana\\source\\repos\\mantranslator\\mantranslator.infrastructure\\vectorstore\\qdrantservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98812055-920C-456E-BA8F-C7D422F7D875}|ManTranslator.Infrastructure\\ManTranslator.Infrastructure.csproj|solutionrelative:mantranslator.infrastructure\\vectorstore\\qdrantservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98812055-920C-456E-BA8F-C7D422F7D875}|ManTranslator.Infrastructure\\ManTranslator.Infrastructure.csproj|d:\\users\\pablo santana\\source\\repos\\mantranslator\\mantranslator.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98812055-920C-456E-BA8F-C7D422F7D875}|ManTranslator.Infrastructure\\ManTranslator.Infrastructure.csproj|solutionrelative:mantranslator.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3190E40-600B-4F05-A317-7759A8116D2F}|ManTranslator.API\\ManTranslator.API.csproj|d:\\users\\pablo santana\\source\\repos\\mantranslator\\mantranslator.api\\mantranslator.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F3190E40-600B-4F05-A317-7759A8116D2F}|ManTranslator.API\\ManTranslator.API.csproj|solutionrelative:mantranslator.api\\mantranslator.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9BB519A-8A51-4D67-9693-69E6D3187468}|ManTranslator.Application\\ManTranslator.Application.csproj|d:\\users\\pablo santana\\source\\repos\\mantranslator\\mantranslator.application\\mantranslator.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F9BB519A-8A51-4D67-9693-69E6D3187468}|ManTranslator.Application\\ManTranslator.Application.csproj|solutionrelative:mantranslator.application\\mantranslator.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 279,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 121,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IAIService.cs",
+              "DocumentMoniker": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.Application\\Interfaces\\AI\\IAIService.cs",
+              "RelativeDocumentMoniker": "ManTranslator.Application\\Interfaces\\AI\\IAIService.cs",
+              "ToolTip": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.Application\\Interfaces\\AI\\IAIService.cs",
+              "RelativeToolTip": "ManTranslator.Application\\Interfaces\\AI\\IAIService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T17:31:57.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.API\\Program.cs",
+              "RelativeDocumentMoniker": "ManTranslator.API\\Program.cs",
+              "ToolTip": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.API\\Program.cs",
+              "RelativeToolTip": "ManTranslator.API\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAhwCcAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T18:05:13.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TranslationRequest.cs",
+              "DocumentMoniker": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.Application\\DTOs\\TranslationRequest.cs",
+              "RelativeDocumentMoniker": "ManTranslator.Application\\DTOs\\TranslationRequest.cs",
+              "ToolTip": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.Application\\DTOs\\TranslationRequest.cs",
+              "RelativeToolTip": "ManTranslator.Application\\DTOs\\TranslationRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T17:33:53.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IEmbeddingService.cs",
+              "DocumentMoniker": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.Application\\Interfaces\\AI\\IEmbeddingService.cs",
+              "RelativeDocumentMoniker": "ManTranslator.Application\\Interfaces\\AI\\IEmbeddingService.cs",
+              "ToolTip": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.Application\\Interfaces\\AI\\IEmbeddingService.cs",
+              "RelativeToolTip": "ManTranslator.Application\\Interfaces\\AI\\IEmbeddingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T17:32:21.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TranslatorController.cs",
+              "DocumentMoniker": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.API\\Controllers\\TranslatorController.cs",
+              "RelativeDocumentMoniker": "ManTranslator.API\\Controllers\\TranslatorController.cs",
+              "ToolTip": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.API\\Controllers\\TranslatorController.cs",
+              "RelativeToolTip": "ManTranslator.API\\Controllers\\TranslatorController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA8wB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T17:58:58.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OllamaService.cs",
+              "DocumentMoniker": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.Infrastructure\\Services\\AI\\OllamaService.cs",
+              "RelativeDocumentMoniker": "ManTranslator.Infrastructure\\Services\\AI\\OllamaService.cs",
+              "ToolTip": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.Infrastructure\\Services\\AI\\OllamaService.cs",
+              "RelativeToolTip": "ManTranslator.Infrastructure\\Services\\AI\\OllamaService.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAQwCwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T17:42:39.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IQdrantService.cs",
+              "DocumentMoniker": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.Application\\Interfaces\\VectorStore\\IQdrantService.cs",
+              "RelativeDocumentMoniker": "ManTranslator.Application\\Interfaces\\VectorStore\\IQdrantService.cs",
+              "ToolTip": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.Application\\Interfaces\\VectorStore\\IQdrantService.cs",
+              "RelativeToolTip": "ManTranslator.Application\\Interfaces\\VectorStore\\IQdrantService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T17:30:42.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TranslatePhraseUseCase.cs",
+              "DocumentMoniker": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.Application\\UseCases\\TranslatePhraseUseCase.cs",
+              "RelativeDocumentMoniker": "ManTranslator.Application\\UseCases\\TranslatePhraseUseCase.cs",
+              "ToolTip": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.Application\\UseCases\\TranslatePhraseUseCase.cs",
+              "RelativeToolTip": "ManTranslator.Application\\UseCases\\TranslatePhraseUseCase.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA8wB0AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T16:52:11.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TraduccionMan.cs",
+              "DocumentMoniker": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.Domain\\TraduccionMan.cs",
+              "RelativeDocumentMoniker": "ManTranslator.Domain\\TraduccionMan.cs",
+              "ToolTip": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.Domain\\TraduccionMan.cs",
+              "RelativeToolTip": "ManTranslator.Domain\\TraduccionMan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T16:48:05.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "QdrantOptions.cs",
+              "DocumentMoniker": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.Infrastructure\\Configuration\\QdrantOptions.cs",
+              "RelativeDocumentMoniker": "ManTranslator.Infrastructure\\Configuration\\QdrantOptions.cs",
+              "ToolTip": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.Infrastructure\\Configuration\\QdrantOptions.cs",
+              "RelativeToolTip": "ManTranslator.Infrastructure\\Configuration\\QdrantOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T17:51:22.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OllamaEmbeddingService.cs",
+              "DocumentMoniker": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.Infrastructure\\Services\\AI\\OllamaEmbeddingService.cs",
+              "RelativeDocumentMoniker": "ManTranslator.Infrastructure\\Services\\AI\\OllamaEmbeddingService.cs",
+              "ToolTip": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.Infrastructure\\Services\\AI\\OllamaEmbeddingService.cs",
+              "RelativeToolTip": "ManTranslator.Infrastructure\\Services\\AI\\OllamaEmbeddingService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAywCAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T17:40:16.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ManTranslator.Infrastructure",
+              "DocumentMoniker": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.Infrastructure\\ManTranslator.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "ManTranslator.Infrastructure\\ManTranslator.Infrastructure.csproj",
+              "ToolTip": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.Infrastructure\\ManTranslator.Infrastructure.csproj",
+              "RelativeToolTip": "ManTranslator.Infrastructure\\ManTranslator.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-09T18:38:49.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ManTranslator.Domain",
+              "DocumentMoniker": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.Domain\\ManTranslator.Domain.csproj",
+              "RelativeDocumentMoniker": "ManTranslator.Domain\\ManTranslator.Domain.csproj",
+              "ToolTip": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.Domain\\ManTranslator.Domain.csproj",
+              "RelativeToolTip": "ManTranslator.Domain\\ManTranslator.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-09T18:37:34.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.API\\appsettings.json",
+              "RelativeDocumentMoniker": "ManTranslator.API\\appsettings.json",
+              "ToolTip": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.API\\appsettings.json",
+              "RelativeToolTip": "ManTranslator.API\\appsettings.json",
+              "ViewState": "AgIAABAAAAAAAAAAAAAYwBkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-09T17:56:02.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TranslationProcessor.cs",
+              "DocumentMoniker": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.Infrastructure\\Services\\Processing\\TranslationProcessor.cs",
+              "RelativeDocumentMoniker": "ManTranslator.Infrastructure\\Services\\Processing\\TranslationProcessor.cs",
+              "ToolTip": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.Infrastructure\\Services\\Processing\\TranslationProcessor.cs",
+              "RelativeToolTip": "ManTranslator.Infrastructure\\Services\\Processing\\TranslationProcessor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T17:50:00.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "QdrantInitializerHostedService.cs",
+              "DocumentMoniker": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.Infrastructure\\VectorStore\\QdrantInitializerHostedService.cs",
+              "RelativeDocumentMoniker": "ManTranslator.Infrastructure\\VectorStore\\QdrantInitializerHostedService.cs",
+              "ToolTip": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.Infrastructure\\VectorStore\\QdrantInitializerHostedService.cs",
+              "RelativeToolTip": "ManTranslator.Infrastructure\\VectorStore\\QdrantInitializerHostedService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwBAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T17:38:09.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "QdrantService.cs",
+              "DocumentMoniker": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.Infrastructure\\VectorStore\\QdrantService.cs",
+              "RelativeDocumentMoniker": "ManTranslator.Infrastructure\\VectorStore\\QdrantService.cs",
+              "ToolTip": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.Infrastructure\\VectorStore\\QdrantService.cs",
+              "RelativeToolTip": "ManTranslator.Infrastructure\\VectorStore\\QdrantService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T17:35:23.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ManTranslator.API",
+              "DocumentMoniker": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.API\\ManTranslator.API.csproj",
+              "RelativeDocumentMoniker": "ManTranslator.API\\ManTranslator.API.csproj",
+              "ToolTip": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.API\\ManTranslator.API.csproj",
+              "RelativeToolTip": "ManTranslator.API\\ManTranslator.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-09T17:34:21.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.Infrastructure\\Class1.cs",
+              "RelativeDocumentMoniker": "ManTranslator.Infrastructure\\Class1.cs",
+              "ToolTip": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.Infrastructure\\Class1.cs",
+              "RelativeToolTip": "ManTranslator.Infrastructure\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T17:34:46.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ManTranslator.Application",
+              "DocumentMoniker": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.Application\\ManTranslator.Application.csproj",
+              "RelativeDocumentMoniker": "ManTranslator.Application\\ManTranslator.Application.csproj",
+              "ToolTip": "D:\\Users\\Pablo Santana\\source\\repos\\ManTranslator\\ManTranslator.Application\\ManTranslator.Application.csproj",
+              "RelativeToolTip": "ManTranslator.Application\\ManTranslator.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-09T16:51:40.511Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

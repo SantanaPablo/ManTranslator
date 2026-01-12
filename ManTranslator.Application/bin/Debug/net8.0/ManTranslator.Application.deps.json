@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ManTranslator.Application/1.0.0": {
+        "dependencies": {
+          "ManTranslator.Domain": "1.0.0"
+        },
+        "runtime": {
+          "ManTranslator.Application.dll": {}
+        }
+      },
+      "ManTranslator.Domain/1.0.0": {
+        "runtime": {
+          "ManTranslator.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ManTranslator.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ManTranslator.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

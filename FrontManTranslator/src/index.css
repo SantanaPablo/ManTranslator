@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Un toque de estilo para el fondo oscuro */
+body {
+  @apply bg-slate-950 text-white;
+  margin: 0;
+}

@@ -1,0 +1,17 @@
+D:\Users\Pablo Santana\source\repos\ManTranslator\ManTranslator.Infrastructure\bin\Debug\net8.0\ManTranslator.Infrastructure.deps.json
+D:\Users\Pablo Santana\source\repos\ManTranslator\ManTranslator.Infrastructure\bin\Debug\net8.0\ManTranslator.Infrastructure.dll
+D:\Users\Pablo Santana\source\repos\ManTranslator\ManTranslator.Infrastructure\bin\Debug\net8.0\ManTranslator.Infrastructure.pdb
+D:\Users\Pablo Santana\source\repos\ManTranslator\ManTranslator.Infrastructure\bin\Debug\net8.0\ManTranslator.Application.dll
+D:\Users\Pablo Santana\source\repos\ManTranslator\ManTranslator.Infrastructure\bin\Debug\net8.0\ManTranslator.Domain.dll
+D:\Users\Pablo Santana\source\repos\ManTranslator\ManTranslator.Infrastructure\bin\Debug\net8.0\ManTranslator.Application.pdb
+D:\Users\Pablo Santana\source\repos\ManTranslator\ManTranslator.Infrastructure\bin\Debug\net8.0\ManTranslator.Domain.pdb
+D:\Users\Pablo Santana\source\repos\ManTranslator\ManTranslator.Infrastructure\obj\Debug\net8.0\ManTranslator.Infrastructure.csproj.AssemblyReference.cache
+D:\Users\Pablo Santana\source\repos\ManTranslator\ManTranslator.Infrastructure\obj\Debug\net8.0\ManTranslator.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\Pablo Santana\source\repos\ManTranslator\ManTranslator.Infrastructure\obj\Debug\net8.0\ManTranslator.Infrastructure.AssemblyInfoInputs.cache
+D:\Users\Pablo Santana\source\repos\ManTranslator\ManTranslator.Infrastructure\obj\Debug\net8.0\ManTranslator.Infrastructure.AssemblyInfo.cs
+D:\Users\Pablo Santana\source\repos\ManTranslator\ManTranslator.Infrastructure\obj\Debug\net8.0\ManTranslator.Infrastructure.csproj.CoreCompileInputs.cache
+D:\Users\Pablo Santana\source\repos\ManTranslator\ManTranslator.Infrastructure\obj\Debug\net8.0\ManTrans.31E98BD3.Up2Date
+D:\Users\Pablo Santana\source\repos\ManTranslator\ManTranslator.Infrastructure\obj\Debug\net8.0\ManTranslator.Infrastructure.dll
+D:\Users\Pablo Santana\source\repos\ManTranslator\ManTranslator.Infrastructure\obj\Debug\net8.0\refint\ManTranslator.Infrastructure.dll
+D:\Users\Pablo Santana\source\repos\ManTranslator\ManTranslator.Infrastructure\obj\Debug\net8.0\ManTranslator.Infrastructure.pdb
+D:\Users\Pablo Santana\source\repos\ManTranslator\ManTranslator.Infrastructure\obj\Debug\net8.0\ref\ManTranslator.Infrastructure.dll

@@ -1,0 +1,35 @@
+services:
+  # Backend .NET
+  mantranslator-api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    container_name: mantranslator-api
+    restart: always
+    ports:
+      - "7123:8080"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Production
+      # Como Qdrant ya corre en la misma máquina (.246), usamos la IP del host
+      - Qdrant__Host=192.168.0.246 
+      - Qdrant__Port=6333
+      # Ollama está en la otra máquina
+      - AI__OllamaBaseUrl=http://192.168.0.232:11434 
+    networks:
+      - man-net
+
+  # Frontend React
+  mantranslator-front:
+    build:
+      context: ./FrontManTranslator
+      dockerfile: Dockerfile
+    container_name: mantranslator-front
+    restart: always
+    ports:
+      - "8081:80"
+    networks:
+      - man-net
+
+networks:
+  man-net:
+    driver: bridge
